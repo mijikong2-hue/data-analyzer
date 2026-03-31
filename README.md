@@ -1,1 +1,2 @@
 ﻿# Analyzer
+Usage instructions
