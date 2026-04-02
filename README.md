@@ -1,2 +1,3 @@
 ﻿# Analyzer
 Usage instructions
+Finalized
